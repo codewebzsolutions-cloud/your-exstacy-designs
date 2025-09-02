@@ -1,0 +1,58 @@
+import { Product } from '../types';
+
+export const mockProducts: Product[] = [
+  {
+    id: '1',
+    name: 'Classic Minimal Tee',
+    price: 29.99,
+    image: 'https://images.unsplash.com/photo-1581655353564-df123a1eb820?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwdC1zaGlydCUyMHdoaXRlfGVufDF8fHx8MTc1Njc5OTU1M3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    description: 'A perfect blend of comfort and style. Made from 100% organic cotton with a relaxed fit.',
+    category: 'Basic',
+    inStock: true,
+  },
+  {
+    id: '2',
+    name: 'Modern Design Tee',
+    price: 34.99,
+    image: 'https://images.unsplash.com/photo-1544723795-3fb6469f5b39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjB0LXNoaXJ0JTIwZGVzaWdufGVufDF8fHx8MTc1Njc5OTU1Mnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    description: 'Contemporary design meets everyday comfort. Premium cotton blend with artistic graphics.',
+    category: 'Design',
+    inStock: true,
+  },
+  {
+    id: '3',
+    name: 'Essential Black Tee',
+    price: 27.99,
+    image: 'https://images.unsplash.com/photo-1708589794486-7767e6062c29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx2aW50YWdlJTIwdC1zaGlydCUyMGRlc2lnbnxlbnwxfHx8fDE3NTY3OTk1NTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    description: 'Timeless black tee that goes with everything. Soft, durable, and versatile for any occasion.',
+    category: 'Basic',
+    inStock: true,
+  },
+  {
+    id: '4',
+    name: 'Vintage Inspired Tee',
+    price: 32.99,
+    image: 'https://images.unsplash.com/photo-1708589794486-7767e6062c29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx2aW50YWdlJTIwdC1zaGlydCUyMGRlc2lnbnxlbnwxfHx8fDE3NTY3OTk1NTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    description: 'Retro vibes with modern comfort. Vintage-inspired design with sustainable materials.',
+    category: 'Vintage',
+    inStock: true,
+  },
+  {
+    id: '5',
+    name: 'Premium Cotton Tee',
+    price: 39.99,
+    image: 'https://images.unsplash.com/photo-1581655353564-df123a1eb820?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwdC1zaGlydCUyMHdoaXRlfGVufDF8fHx8MTc1Njc5OTU1M3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    description: 'Luxury meets comfort. Premium organic cotton with superior stitching and fit.',
+    category: 'Premium',
+    inStock: true,
+  },
+  {
+    id: '6',
+    name: 'Graphic Design Tee',
+    price: 36.99,
+    image: 'https://images.unsplash.com/photo-1544723795-3fb6469f5b39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjB0LXNoaXJ0JTIwZGVzaWdufGVufDF8fHx8MTc1Njc5OTU1Mnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    description: 'Bold graphics for bold personalities. Eye-catching designs with comfortable everyday wear.',
+    category: 'Design',
+    inStock: false,
+  },
+];
